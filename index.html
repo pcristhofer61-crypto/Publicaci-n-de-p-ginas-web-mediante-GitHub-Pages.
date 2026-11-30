@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitio educativo sobre diseño y desarrollo web, HTML, CSS, JavaScript y publicación con GitHub Pages.">
+  <title>Diseño y Desarrollo Web | Cristhofer Pacheco</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <nav class="nav container">
+      <a class="brand" href="#inicio"><span class="logo">{"</>"}</span><span>WEB<span class="gold">LAB</span><small>DISEÑO & DESARROLLO</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#desarrollo">Desarrollo web</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#github">GitHub Pages</a>
+        <a href="#autor">Autor</a>
+      </div>
+    </nav>
+    <div class="hero-content container">
+      <p class="eyebrow">APRENDE · DISEÑA · PUBLICA</p>
+      <h1>Ideas que se<br>convierten en <span>web.</span></h1>
+      <p class="hero-lead">Descubre cómo se construyen los sitios web con HTML, CSS y JavaScript, y cómo puedes compartirlos en internet usando GitHub Pages.</p>
+      <a class="button button-gold" href="#desarrollo">Explorar contenido <span>↘</span></a>
+      <div class="hero-caption"><span class="dot"></span> PROYECTO EDUCATIVO · DISEÑO Y DESARROLLO WEB</div>
+    </div>
+    <div class="code-art" aria-hidden="true"><span>&lt;html&gt;</span><span class="indent">&lt;head&gt;</span><span class="indent2">&lt;title&gt;Mi web&lt;/title&gt;</span><span class="indent">&lt;/head&gt;</span><span>&lt;body&gt;</span><span class="indent">&lt;h1&gt;Hola mundo&lt;/h1&gt;</span><span>&lt;/body&gt;</span><span>&lt;/html&gt;</span></div>
+    <div class="orb orb-a"></div><div class="orb orb-b"></div>
+  </header>
+
+  <main>
+    <section class="section container" id="desarrollo">
+      <div class="eyebrow dark">01 / CONCEPTOS BÁSICOS</div>
+      <div class="intro-grid">
+        <h2>¿Qué es el <em>desarrollo web?</em></h2>
+        <div><p class="lead">Es el proceso de crear y mantener sitios y aplicaciones que funcionan a través de internet.</p><p class="muted">Combina estructura, diseño y programación para presentar información, ofrecer servicios y permitir que las personas interactúen desde distintos dispositivos.</p></div>
+      </div>
+      <div class="feature-strip">
+        <div><strong>01</strong><span>Planificar el contenido</span></div>
+        <div><strong>02</strong><span>Diseñar la interfaz</span></div>
+        <div><strong>03</strong><span>Programar funciones</span></div>
+        <div><strong>04</strong><span>Probar y publicar</span></div>
+      </div>
+    </section>
+
+    <section class="tech-section" id="tecnologias">
+      <div class="container section">
+        <div class="eyebrow dark">02 / TECNOLOGÍAS PRINCIPALES</div>
+        <div class="section-heading"><h2>Tres tecnologías.<br><em>Un sitio completo.</em></h2><p>Cada herramienta cumple una función importante en la creación de una página web.</p></div>
+        <div class="tech-grid">
+          <article class="tech-card html-card"><div class="tech-icon">&lt;/&gt;</div><div class="tech-label">ESTRUCTURA</div><h3>HTML</h3><p>Organiza el contenido de la página: títulos, párrafos, imágenes, enlaces y secciones.</p><code>&lt;h1&gt;Hola mundo&lt;/h1&gt;</code></article>
+          <article class="tech-card css-card"><div class="tech-icon">✳</div><div class="tech-label">PRESENTACIÓN</div><h3>CSS</h3><p>Define los colores, tamaños, espacios, tipografías y la distribución visual del sitio.</p><code>h1 { color: blue; }</code></article>
+          <article class="tech-card js-card"><div class="tech-icon">JS</div><div class="tech-label">INTERACTIVIDAD</div><h3>JavaScript</h3><p>Permite responder a acciones del usuario, validar datos y actualizar elementos.</p><code>alert("¡Bienvenido!");</code></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="github">
+      <div class="eyebrow dark">03 / PUBLICACIÓN WEB</div>
+      <div class="intro-grid github-intro">
+        <h2>Tu página en internet con <em>GitHub Pages.</em></h2>
+        <div><p class="lead">GitHub Pages es un servicio que permite publicar sitios web estáticos directamente desde un repositorio de GitHub.</p><p class="muted">Es útil para proyectos escolares, portafolios, documentación y páginas informativas. Puedes publicar archivos HTML, CSS y JavaScript sin contratar un alojamiento web tradicional.</p><a class="text-link" href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">Conocer GitHub Pages ↗</a></div>
+      </div>
+      <div class="publish-flow">
+        <div class="flow-step"><span>01</span><div><h3>Crear repositorio</h3><p>Abre una cuenta en GitHub y crea un repositorio público para tu proyecto.</p></div></div>
+        <div class="flow-step"><span>02</span><div><h3>Subir los archivos</h3><p>Agrega index.html, estilos.css y script.js al repositorio.</p></div></div>
+        <div class="flow-step"><span>03</span><div><h3>Activar Pages</h3><p>En Settings → Pages, selecciona la rama main y la carpeta /(root).</p></div></div>
+        <div class="flow-step"><span>04</span><div><h3>Verificar publicación</h3><p>Espera a que termine el despliegue y abre la dirección que GitHub genera.</p></div></div>
+      </div>
+      <div class="tip"><strong>Consejo:</strong> el archivo principal debe llamarse <b>index.html</b> y estar en la ubicación que configuraste para GitHub Pages.</div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefits-inner">
+        <div><div class="eyebrow">04 / ¿POR QUÉ PUBLICAR?</div><h2>Comparte tu<br><span>creación.</span></h2></div>
+        <div class="benefit-list">
+          <p><b>Acceso público</b><span>Otras personas pueden visitar tu página mediante un enlace.</span></p>
+          <p><b>Ideal para aprender</b><span>Permite practicar el flujo de trabajo de un proyecto web.</span></p>
+          <p><b>Integración con GitHub</b><span>Los cambios del repositorio pueden actualizar el sitio publicado.</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="autor">
+    <div class="container footer-main">
+      <div><a class="brand footer-brand" href="#inicio"><span class="logo">{"</>"}</span><span>WEB<span class="gold">LAB</span></span></a><p>La tecnología convierte ideas en experiencias digitales.</p></div>
+      <div class="author"><span>ELABORADO POR</span><strong>CRISTHOFER PACHECO</strong><small>Segundo Bachillerato Técnico Informática</small></div>
+      <a class="top-link" href="#inicio">VOLVER ARRIBA ↑</a>
+    </div>
+    <div class="container footer-bottom">DISEÑO Y DESARROLLO WEB · DOCENTE: JAIME BACULIMA · 2026</div>
+  </footer>
+</body>
+</html>
